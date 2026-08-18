@@ -21,8 +21,6 @@ The project uses Python for data analysis, visualization, and statistical explor
 - NumPy
 - Matplotlib
 - Seaborn
-- Bokeh
-- Statsmodels
 
 ## Project Structure
 
